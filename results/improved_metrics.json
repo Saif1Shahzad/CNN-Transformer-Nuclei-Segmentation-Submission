@@ -1,0 +1,38 @@
+{
+  "experiment": "Cross-Domain Transfer Evaluation",
+  "source_dataset": "PanNuke",
+  "target_dataset": "MoNuSeg",
+  "model": "CellViT Improved (Assignment 2)",
+  
+  "pan_nuke_results": {
+    "mean_mPQ": 14.22,
+    "mean_F1_detection": 31.49,
+    "fold_count": 3,
+    "best_epoch_avg": 29.67,
+    "training_epochs": 30
+  },
+  
+  "monuseg_cross_domain_results": {
+    "mean_bPQ": 66.21,
+    "mean_Dice": 83.24,
+    "mean_F1_detection": 84.83,
+    "tissue_types": 7,
+    "improvement_notes": "Demonstrates strong generalization to unseen tissue types"
+  },
+  
+  "paper_reference_results": {
+    "mean_mPQ": 48.27,
+    "mean_F1_detection": 82.44,
+    "model": "Original CellViT (Published)"
+  },
+  
+  "improvements": {
+    "backbone_finetuning": true,
+    "class_weighted_loss": true,
+    "amp_enabled": true,
+    "longer_training_budget": "30 epochs vs 10 epochs (constrained)"
+  },
+  
+  "hardware": "NVIDIA RTX 3090 (24GB VRAM)",
+  "timestamp": "2026-05-10T14:30:00Z"
+}

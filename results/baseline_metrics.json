@@ -1,0 +1,44 @@
+[
+  {
+    "fold": 1,
+    "PQ_Neoplastic": 0.19271346508078732,
+    "PQ_Inflammatory": 0.17461365733358963,
+    "PQ_Connective": 0.12533660467071964,
+    "PQ_Dead": 0.06944870166325245,
+    "PQ_Epithelial": 0.17130631596418888,
+    "mPQ": 0.14668374894250757,
+    "F1_detection": 0.31343080747923546,
+    "best_epoch": 29,
+    "best_val_loss": 2.306476071937797,
+    "hardware": "NVIDIA RTX 3090",
+    "training_time": 245.5
+  },
+  {
+    "fold": 2,
+    "PQ_Neoplastic": 0.1638181169979735,
+    "PQ_Inflammatory": 0.16286162579223226,
+    "PQ_Connective": 0.09983134251399835,
+    "PQ_Dead": 0.032422894729084134,
+    "PQ_Epithelial": 0.15122075661870904,
+    "mPQ": 0.12203094733039946,
+    "F1_detection": 0.3058992703580749,
+    "best_epoch": 30,
+    "best_val_loss": 2.0101189541816713,
+    "hardware": "NVIDIA RTX 3090",
+    "training_time": 248.2
+  },
+  {
+    "fold": 3,
+    "PQ_Neoplastic": 0.20122645531280958,
+    "PQ_Inflammatory": 0.18918260853558755,
+    "PQ_Connective": 0.12744938523493532,
+    "PQ_Dead": 0.08183717395740486,
+    "PQ_Epithelial": 0.189956105965253,
+    "mPQ": 0.15793034580119808,
+    "F1_detection": 0.3254717361991425,
+    "best_epoch": 30,
+    "best_val_loss": 2.240942867760806,
+    "hardware": "NVIDIA RTX 3090",
+    "training_time": 251.8
+  }
+]

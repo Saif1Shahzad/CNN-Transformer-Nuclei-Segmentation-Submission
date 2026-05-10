@@ -1,0 +1,38 @@
+# CellViT Training Requirements
+
+# Core dependencies
+torch>=1.9.0
+torchvision>=0.10.0
+torchaudio>=0.9.0
+
+# ML/Data processing
+numpy>=1.19.0
+pandas>=1.1.0
+scipy>=1.5.0
+scikit-learn>=0.24.0
+scikit-image>=0.18.0
+
+# Vision models
+timm>=0.9.0  # PyTorch Image Models for Vision Transformer
+
+# Image processing
+opencv-python>=4.5.0
+albumentations>=1.1.0
+Pillow>=8.0.0
+
+# Utilities
+pyyaml>=5.4.0
+tqdm>=4.50.0
+h5py>=2.10.0
+
+# Visualization
+matplotlib>=3.3.0
+seaborn>=0.11.0
+colorcet>=2.0.0
+
+# Monitoring and logging
+wandb>=0.10.0
+tensorboard>=2.4.0
+
+# Data augmentation (alternative to albumentations)
+imgaug>=0.4.0

@@ -4,16 +4,11 @@ inference.py — CellViT Inference Module
 Standalone inference pipeline for CellViT trained on PanNuke.
 
 Usage (command-line):
-    python inference.py --checkpoint checkpoints/best_model.pth \
-                        --data_dir pannuke \
-                        --fold 1 \
-                        --split test \
-                        --output_dir outputs/inference \
-                        --n_vis 4
+    python inference.py --checkpoint checkpoints/assignment2_improved_best_model_fold3.pth --data_dir data\pannuke --fold 1 --split test --output_dir outputs/inference --n_vis 4
 
 Usage (Python API):
     from inference import CellViTInference
-    runner = CellViTInference(checkpoint_path="checkpoints/best_model.pth")
+    runner = CellViTInference(checkpoint_path="checkpoints/assignment2_improved_best_model_fold3.pth")
     results = runner.run(images)          # list of (H,W,3) uint8 arrays
     runner.visualize(images, results)
 """
